@@ -20,7 +20,7 @@ public class Demotest {
 		
 		driver.get("https://www.docsumo.com");
 		
-		 Actions action = new Actions(driver);
+		 Actions sanction = new Actions(driver);
 		 
 		WebElement toolsMenu = driver.findElement(By.xpath("(//div[@class='nav-dropdown-icon w-icon-dropdown-toggle'])[2]"));
 		action.moveToElement(toolsMenu).perform();
@@ -32,7 +32,7 @@ public class Demotest {
        // uploadfile.send_keys('C:\\Users\\Admin\\Doc.pdf');
         Thread.sleep(2000);
         uploadfile.sendKeys("C:/Users/Admin/Doc.pdf");
-        
+ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½
 
 	}
 
